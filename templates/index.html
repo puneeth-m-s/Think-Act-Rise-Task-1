@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Court Data Fetcher</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h2>Search Case Information</h2>
+    <form method="POST">
+        <label>Case Type:</label>
+        <input type="text" name="case_type" required>
+
+        <label>Case Number:</label>
+        <input type="text" name="case_number" required>
+
+        <label>Filing Year:</label>
+        <input type="text" name="filing_year" required>
+
+        <button type="submit">Search</button>
+    </form>
+</body>
+</html>
